@@ -306,6 +306,7 @@
       document.documentElement.lang = next;
       select.value = next;
       for (const bind of bindings) bind();
+      $('f-provider').querySelector('option[value=""]').textContent = translateMessage('All providers');
     }
 
     apply(saved === 'ru' || saved === 'en' ? saved : browserLanguage === 'ru' ? 'ru' : 'en');
